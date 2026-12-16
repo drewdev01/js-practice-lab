@@ -5,6 +5,7 @@
 // ****
 // *****
 
+//crrative solution
   let n=5
   let str='*'
 

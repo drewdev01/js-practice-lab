@@ -12,7 +12,7 @@ for (let i=1;i<=n;i++){
   for(let k=1;k<=n-i;k++)process.stdout.write(" ")
   for(let j=1;j<=i;j++){
 process.stdout.write("*")
-  if(j<i)process.stdout.write(" ")   //can use b isntead of  blank for checking if space is being peinted or not
+  if(j<i)process.stdout.write(" ")   //can use b instead of blank for checking if space is being printed or not
   }  
     console.log()
 }

@@ -14,3 +14,9 @@ for(let i=0;i<n;i++){
 }
 
 console.log(sum)
+
+//alternative ways
+// b = a + b; // b now holds (old_a + old_b)
+// a = b - a; // (old_a + old_b) - old_a = old_b
+
+// [a, b] = [b, a + b];
