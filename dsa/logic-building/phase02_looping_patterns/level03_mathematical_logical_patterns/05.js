@@ -19,6 +19,18 @@ n+=big
 
 console.log(lcm)
 
+//alternative
+// let a=27
+// let m=a
+// let b=18
+// let n=b
+
+// while(b!=0){
+// [a,b]=[b,a%b]
+// }
+
+// console.log(Math.abs(m*n)/Math.abs(a))
+
 //alternative solution
 // LCM(a, b) = |a * b| / GCD(a, b)
 // let first = 12, second = 18;

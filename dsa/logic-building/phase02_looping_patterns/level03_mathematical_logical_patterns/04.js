@@ -22,7 +22,7 @@ console.log(hcf)
 // }
 
 
-//can apply euclids division rule
+//can apply euclids algorithm
 //alternative solution
 // let first = 48, second = 18;
 // while (second != 0) {
