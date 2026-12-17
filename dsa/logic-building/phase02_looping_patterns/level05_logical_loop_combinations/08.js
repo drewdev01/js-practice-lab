@@ -4,7 +4,7 @@ let n=5
 
 for(let i=1;i<=n;i++){
   let fact=1
-for(let j=1;j<=i;j++){
+for(let j=2;j<=i;j++){   //even if loop doesnt run, default value is 1
   fact*=j
 }
 console.log(fact)

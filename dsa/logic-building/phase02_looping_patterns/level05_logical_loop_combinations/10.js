@@ -6,7 +6,7 @@ let sum=0
 
 for(let i of test){
 if(i===0)continue
-else sum+=i
+sum+=i                  //else is optional
 }
 
 console.log(sum)
