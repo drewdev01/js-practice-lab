@@ -21,3 +21,10 @@ for(let i=n;i>=1;i--){
   for(let j=1;j<=i;j++)str+='*'
   console.log(str)
 }
+
+//alternate lower half
+// for(let i=1;i<=n;i++){
+//   let str=''
+//   for(let j=1;j<=n-i+1;j++)str+='*'
+//   console.log(str)
+// }
